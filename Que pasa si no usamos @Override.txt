@@ -1,0 +1,1 @@
+Si no usamos @Override, Java no nos avisara que estamos sobrescribiendo algo posiblemente incorrectamente, o sea que usar @Override nos ayuda a evitar algunos errores viendo que estamos sobrescribiendo algo correctamente ya que le estamos avisando a Java que estamos reemplazando un método.
